@@ -17,6 +17,6 @@ As a social innovation project, MEDI Kita is specifically build to combat risky 
 
 > However, this project is still in its early stages. Should anyone be interested in joining the project’s development, please feel free to contact me directly via LinkedIn on my profile.
 
-Updates on the project’s progress will be shared via this repository page.
+Updates on the project’s progress will (hopefully) be shared via this repository page.
 
 Thank you.
